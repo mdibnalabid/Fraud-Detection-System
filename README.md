@@ -264,7 +264,7 @@ Risk Score = (Anomaly Score × 0.6) + (Rule Score × 0.4)
 
 ### Frontend → Vercel *(once the dashboard code is published)*
 
-- **Root:** `dashboard`
+- **Root:** `dashboard` 
 - **Framework:** Next.js
 - **Env:** `NEXT_PUBLIC_API_URL`
 
